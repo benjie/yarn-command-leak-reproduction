@@ -1,0 +1,6 @@
+{
+  "name": "b",
+  "scripts": {
+    "some:command": "echo 'HELLO FROM b'"
+  }
+}
